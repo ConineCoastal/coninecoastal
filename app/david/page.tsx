@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Image from "next/image"
+import { IosSaveHint } from "@/components/card/ios-save-hint"
 import { PERSONAL_CARD_LINKEDIN, PERSONAL_CARD_NAME, PERSONAL_CARD_PHOTO, hasPhoto } from "@/lib/personal-card"
 
 // David's personal contact card, reached by QR code. Not in the sitemap or the nav.
@@ -45,6 +46,7 @@ export default function PersonalCardPage() {
         </svg>
         Save my contact
       </a>
+      <IosSaveHint className="mt-3" />
       <a
         href={PERSONAL_CARD_LINKEDIN}
         rel="noopener noreferrer"
