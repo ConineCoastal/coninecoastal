@@ -5,6 +5,7 @@ import { card, VCARD_PATH } from "@/config/card"
 import { formatEventBadge, parseEvent, parseRef } from "@/lib/card/entry"
 import { parseBookingUrl } from "@/lib/card/booking"
 import { CardLeadForm } from "@/components/card/card-lead-form"
+import { IosSaveHint } from "@/components/card/ios-save-hint"
 
 /**
  * The Conine Coastal conference contact card. Reached from a QR code, never from the site's
@@ -77,6 +78,7 @@ export default async function CardPage({ searchParams }: Props) {
         <UserPlus aria-hidden="true" className="size-5" />
         {card.copy.saveLabel}
       </a>
+      <IosSaveHint className="mt-3 text-center" />
 
       <hr className="mt-10 border-gray-200" />
 
